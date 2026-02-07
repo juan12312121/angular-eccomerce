@@ -1,0 +1,23 @@
+<!-- CARACTERISTICAS SECTION -->
+<section class="py-20 px-4 sm:px-6 lg:px-8 bg-gray-50">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center mb-16 animate-fade-in">
+      <h2 class="text-5xl font-black text-gray-900 mb-4">¿Por qué elegir ShopHub?</h2>
+      <p class="text-xl text-gray-600 text-body max-w-2xl mx-auto">
+        Ofrecemos la mejor experiencia de compra en línea con productos de calidad y excelente servicio
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div *ngFor="let feature of features"
+           class="card-hover bg-white p-8 rounded-xl border border-gray-100 animate-fade-in"
+           [ngClass]="'delay-' + feature.delay">
+        <div class="icon-bg mb-6">
+          <i [class]="'fas ' + feature.icon + ' text-2xl text-white'"></i>
+        </div>
+        <h3 class="text-xl font-bold text-gray-900 mb-3">{{ feature.title }}</h3>
+        <p class="text-gray-600 text-body">{{ feature.description }}</p>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,50 @@
+<!-- FOOTER -->
+<footer class="bg-gray-900 text-white py-16 px-4 sm:px-6 lg:px-8">
+  <div class="max-w-7xl mx-auto">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+      <!-- Brand -->
+      <div>
+        <div class="text-2xl font-black bg-gradient-to-r from-[#FF6B35] to-[#FFB627] bg-clip-text text-transparent mb-4">
+          ShopHub
+        </div>
+        <p class="text-gray-400">Tu tienda online de confianza con los mejores productos y precios.</p>
+      </div>
+
+      <!-- Dynamic Columns -->
+      <div *ngFor="let column of footerColumns">
+        <h4 class="font-bold mb-4">{{ column.title }}</h4>
+        <ul class="space-y-2 text-gray-400">
+          <li *ngFor="let link of column.links">
+            <a [href]="link.url" class="hover:text-white">{{ link.text }}</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Social -->
+      <div>
+        <h4 class="font-bold mb-4">Seguir</h4>
+        <div class="flex gap-4">
+          <a *ngFor="let social of socialLinks"
+             [href]="social.url"
+             class="text-gray-400 hover:text-[#FF6B35]">
+            <i class="fab {{ social.icon }}"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="border-t border-gray-800 pt-8">
+      <div class="flex flex-col md:flex-row justify-between items-center text-gray-400 text-sm">
+        <p>&copy; {{ currentYear }} ShopHub. Todos los derechos reservados.</p>
+        <div class="flex gap-6 mt-4 md:mt-0">
+          <a *ngFor="let link of legalLinks"
+             [href]="link.url"
+             class="hover:text-white">
+            {{ link.text }}
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>

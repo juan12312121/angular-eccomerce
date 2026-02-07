@@ -1,0 +1,44 @@
+<!-- HERO SECTION -->
+<section class="pt-32 pb-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-gray-50 to-white">
+  <div class="max-w-7xl mx-auto">
+    <div class="grid hero-grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      <!-- Content -->
+      <div class="animate-fade-in">
+        <div class="badge-new inline-block mb-4">
+          <i class="fas fa-rocket mr-2"></i> NUEVO EN 2024
+        </div>
+        <h1 class="text-5xl md:text-6xl font-black leading-tight mb-6 text-gray-900">
+          Descubre tu próxima compra
+          <span class="bg-gradient-to-r from-[#FF6B35] to-[#004E89] bg-clip-text text-transparent">favorita</span>
+        </h1>
+        <p class="text-xl text-gray-600 text-body mb-8 leading-relaxed">
+          Explora miles de productos de calidad premium a precios increíbles. Envíos rápidos y seguros a toda la república mexicana.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="productos.html" class="px-8 py-4 gradient-primary text-white rounded-lg font-bold text-lg hover:shadow-lg text-center transition-all">
+            <i class="fas fa-shopping-cart mr-2"></i> Explorar Tienda
+          </a>
+          <a href="productos.html" class="px-8 py-4 bg-white border-2 border-[#004E89] text-[#004E89] rounded-lg font-bold text-lg hover:bg-[#004E89] hover:text-white text-center transition-all shadow-md">
+            <i class="fas fa-tag mr-2"></i> Ver Ofertas
+          </a>
+        </div>
+
+        <!-- Stats -->
+        <div class="grid grid-cols-3 gap-8 mt-12 pt-12 border-t border-gray-200">
+          <div *ngFor="let stat of stats">
+            <div class="text-3xl font-black text-[#FF6B35]">{{ stat.value }}</div>
+            <div class="text-gray-600 text-sm mt-1">{{ stat.label }}</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Image -->
+      <div class="animate-fade-in delay-2">
+        <div class="image-overlay rounded-2xl overflow-hidden shadow-2xl">
+          <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=800&h=600&fit=crop" alt="Shopping" class="w-full h-96 md:h-full">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
